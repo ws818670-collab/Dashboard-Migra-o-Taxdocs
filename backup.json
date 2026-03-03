@@ -1,0 +1,254 @@
+﻿{
+    "generatedAt":  "2026-03-03T12:01:26.7362005-03:00",
+    "workspace":  "C:\\Meus-Projetos\\dashboard migracao taxdocs",
+    "totalFiles":  48,
+    "git":  {
+                "branch":  null,
+                "commit":  null,
+                "status":  [
+
+                           ]
+            },
+    "files":  [
+                  {
+                      "path":  ".firebaserc",
+                      "sizeBytes":  61,
+                      "lastWriteTime":  "2025-09-29T18:58:45.0425086-03:00"
+                  },
+                  {
+                      "path":  ".gitignore",
+                      "sizeBytes":  310,
+                      "lastWriteTime":  "2025-09-24T11:43:00.0728977-03:00"
+                  },
+                  {
+                      "path":  "404.html",
+                      "sizeBytes":  1808,
+                      "lastWriteTime":  "2025-09-29T18:57:57.8958671-03:00"
+                  },
+                  {
+                      "path":  "backup-20260303-115821.json",
+                      "sizeBytes":  10506,
+                      "lastWriteTime":  "2026-03-03T11:58:34.7776347-03:00"
+                  },
+                  {
+                      "path":  "firebase.json",
+                      "sizeBytes":  235,
+                      "lastWriteTime":  "2025-09-29T19:19:49.8977254-03:00"
+                  },
+                  {
+                      "path":  "index.html",
+                      "sizeBytes":  4606,
+                      "lastWriteTime":  "2025-09-29T18:57:58.0514480-03:00"
+                  },
+                  {
+                      "path":  "package-lock.json",
+                      "sizeBytes":  701368,
+                      "lastWriteTime":  "2025-09-28T13:09:57.1433576-03:00"
+                  },
+                  {
+                      "path":  "package.json",
+                      "sizeBytes":  928,
+                      "lastWriteTime":  "2025-09-28T13:09:56.3818853-03:00"
+                  },
+                  {
+                      "path":  "README.md",
+                      "sizeBytes":  3359,
+                      "lastWriteTime":  "2025-09-24T11:43:18.6774439-03:00"
+                  },
+                  {
+                      "path":  ".firebase\\hosting.YnVpbGQ.cache",
+                      "sizeBytes":  1425,
+                      "lastWriteTime":  "2026-01-09T20:09:05.4037678-03:00"
+                  },
+                  {
+                      "path":  "build\\asset-manifest.json",
+                      "sizeBytes":  517,
+                      "lastWriteTime":  "2026-01-09T20:05:11.1198992-03:00"
+                  },
+                  {
+                      "path":  "build\\favicon.ico",
+                      "sizeBytes":  3870,
+                      "lastWriteTime":  "2025-09-24T11:43:12.1771917-03:00"
+                  },
+                  {
+                      "path":  "build\\index.html",
+                      "sizeBytes":  674,
+                      "lastWriteTime":  "2026-01-09T20:05:11.1051299-03:00"
+                  },
+                  {
+                      "path":  "build\\logo192.png",
+                      "sizeBytes":  5347,
+                      "lastWriteTime":  "2025-09-24T11:43:19.2865152-03:00"
+                  },
+                  {
+                      "path":  "build\\logo512.png",
+                      "sizeBytes":  9664,
+                      "lastWriteTime":  "2025-09-24T11:43:20.0542927-03:00"
+                  },
+                  {
+                      "path":  "build\\manifest.json",
+                      "sizeBytes":  492,
+                      "lastWriteTime":  "2025-09-24T11:43:16.6358016-03:00"
+                  },
+                  {
+                      "path":  "build\\robots.txt",
+                      "sizeBytes":  67,
+                      "lastWriteTime":  "2025-09-24T11:43:21.0743121-03:00"
+                  },
+                  {
+                      "path":  "build\\static\\css\\main.e6c13ad2.css",
+                      "sizeBytes":  337,
+                      "lastWriteTime":  "2026-01-09T20:05:11.1229528-03:00"
+                  },
+                  {
+                      "path":  "build\\static\\css\\main.e6c13ad2.css.map",
+                      "sizeBytes":  584,
+                      "lastWriteTime":  "2026-01-09T20:05:11.1229528-03:00"
+                  },
+                  {
+                      "path":  "build\\static\\js\\453.9ab87d04.chunk.js",
+                      "sizeBytes":  4478,
+                      "lastWriteTime":  "2026-01-09T20:05:11.1229528-03:00"
+                  },
+                  {
+                      "path":  "build\\static\\js\\453.9ab87d04.chunk.js.map",
+                      "sizeBytes":  10597,
+                      "lastWriteTime":  "2026-01-09T20:05:11.1229528-03:00"
+                  },
+                  {
+                      "path":  "build\\static\\js\\main.7e568fdd.js",
+                      "sizeBytes":  709589,
+                      "lastWriteTime":  "2026-01-09T20:05:11.1229528-03:00"
+                  },
+                  {
+                      "path":  "build\\static\\js\\main.7e568fdd.js.LICENSE.txt",
+                      "sizeBytes":  8893,
+                      "lastWriteTime":  "2026-01-09T20:05:11.1229528-03:00"
+                  },
+                  {
+                      "path":  "build\\static\\js\\main.7e568fdd.js.map",
+                      "sizeBytes":  4637359,
+                      "lastWriteTime":  "2026-01-09T20:05:11.1229528-03:00"
+                  },
+                  {
+                      "path":  "cd dashborard\\index.html",
+                      "sizeBytes":  4606,
+                      "lastWriteTime":  "2025-09-30T08:14:33.6860607-03:00"
+                  },
+                  {
+                      "path":  "Chamado Movidesk\\Ticket.csv",
+                      "sizeBytes":  126,
+                      "lastWriteTime":  "2025-09-29T15:31:27.0706774-03:00"
+                  },
+                  {
+                      "path":  "functions\\.gitignore",
+                      "sizeBytes":  21,
+                      "lastWriteTime":  "2025-09-26T08:34:47.2450598-03:00"
+                  },
+                  {
+                      "path":  "functions\\index.js",
+                      "sizeBytes":  1107,
+                      "lastWriteTime":  "2025-09-26T09:50:37.7102208-03:00"
+                  },
+                  {
+                      "path":  "functions\\package-lock.json",
+                      "sizeBytes":  259864,
+                      "lastWriteTime":  "2025-09-26T09:42:31.6901253-03:00"
+                  },
+                  {
+                      "path":  "functions\\package.json",
+                      "sizeBytes":  600,
+                      "lastWriteTime":  "2025-09-26T09:42:31.4949363-03:00"
+                  },
+                  {
+                      "path":  "public\\favicon.ico",
+                      "sizeBytes":  3870,
+                      "lastWriteTime":  "2025-09-24T11:43:12.1771917-03:00"
+                  },
+                  {
+                      "path":  "public\\index.html",
+                      "sizeBytes":  1751,
+                      "lastWriteTime":  "2025-09-24T17:14:13.9613847-03:00"
+                  },
+                  {
+                      "path":  "public\\logo192.png",
+                      "sizeBytes":  5347,
+                      "lastWriteTime":  "2025-09-24T11:43:19.2865152-03:00"
+                  },
+                  {
+                      "path":  "public\\logo512.png",
+                      "sizeBytes":  9664,
+                      "lastWriteTime":  "2025-09-24T11:43:20.0542927-03:00"
+                  },
+                  {
+                      "path":  "public\\manifest.json",
+                      "sizeBytes":  492,
+                      "lastWriteTime":  "2025-09-24T11:43:16.6358016-03:00"
+                  },
+                  {
+                      "path":  "public\\robots.txt",
+                      "sizeBytes":  67,
+                      "lastWriteTime":  "2025-09-24T11:43:21.0743121-03:00"
+                  },
+                  {
+                      "path":  "scripts\\backup-json.ps1",
+                      "sizeBytes":  1071,
+                      "lastWriteTime":  "2026-03-03T11:59:32.6035800-03:00"
+                  },
+                  {
+                      "path":  "src\\App.css",
+                      "sizeBytes":  564,
+                      "lastWriteTime":  "2025-09-24T11:43:05.7715704-03:00"
+                  },
+                  {
+                      "path":  "src\\App.js",
+                      "sizeBytes":  8659,
+                      "lastWriteTime":  "2025-10-07T08:17:38.2690446-03:00"
+                  },
+                  {
+                      "path":  "src\\App.test.js",
+                      "sizeBytes":  246,
+                      "lastWriteTime":  "2025-09-24T11:43:13.9956002-03:00"
+                  },
+                  {
+                      "path":  "src\\firebase.js",
+                      "sizeBytes":  742,
+                      "lastWriteTime":  "2025-09-28T13:13:33.4013309-03:00"
+                  },
+                  {
+                      "path":  "src\\index.css",
+                      "sizeBytes":  366,
+                      "lastWriteTime":  "2025-09-24T11:43:08.4608391-03:00"
+                  },
+                  {
+                      "path":  "src\\index.js",
+                      "sizeBytes":  535,
+                      "lastWriteTime":  "2025-09-24T11:43:14.8365710-03:00"
+                  },
+                  {
+                      "path":  "src\\logo.svg",
+                      "sizeBytes":  2632,
+                      "lastWriteTime":  "2025-09-24T11:43:20.6707738-03:00"
+                  },
+                  {
+                      "path":  "src\\reportWebVitals.js",
+                      "sizeBytes":  362,
+                      "lastWriteTime":  "2025-09-24T11:43:15.8382661-03:00"
+                  },
+                  {
+                      "path":  "src\\setupTests.js",
+                      "sizeBytes":  241,
+                      "lastWriteTime":  "2025-09-24T11:43:16.2370925-03:00"
+                  },
+                  {
+                      "path":  "y\\404.html",
+                      "sizeBytes":  1808,
+                      "lastWriteTime":  "2025-09-29T18:58:44.9374450-03:00"
+                  },
+                  {
+                      "path":  "y\\index.html",
+                      "sizeBytes":  4606,
+                      "lastWriteTime":  "2025-09-29T18:58:45.0375098-03:00"
+                  }
+              ]
+}
